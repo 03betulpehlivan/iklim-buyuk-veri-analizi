@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Büyük veri dosyalarını GitHub'a yükleme (sample klasörü hariç)
+data/raw/
+data/clean/
+data/aggregated/
+*.parquet
+*.orc
+*.zip
+*.tar.gz
+*.csv
+!data/sample/*.csv
