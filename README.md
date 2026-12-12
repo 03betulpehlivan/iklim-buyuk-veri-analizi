@@ -41,11 +41,14 @@
 | :--- | :--- | :--- |
 | `station` | İstasyon ID | Metin |
 | `date` | Ölçüm tarihi | YYYY-AA-GG |
-| `tavg` / `tmin` / `tmax` | Günlük ortalama, min, max sıcaklık | °C |
+| `temp` / `tmin` / `tmax` | Günlük ortalama, min, max sıcaklık | °C |
+| `rhum` | Günlük ortalama bağıl nem | % |
 | `prcp` | Günlük toplam yağış | mm |
-| `snow` | Kar kalınlığı | mm |
-| `wdir` / `wspd` / `wpgt` | Rüzgar yönü, ortalama hızı ve maks. hamlesi | Derece / km/sa |
+| `snwd` | Kar kalınlığı | mm |
+| `wspd` / `wpgt` | Ortalama rüzgar hızı ve maks. rüzgar hamlesi | km/sa |
 | `pres` | Deniz seviyesi hava basıncı | hPa |
 | `tsun` | Günlük güneşlenme süresi | Dakika |
+| `cldc` | Bulutluluk oranı | Okta |
+| `*_source` | İlgili ölçümün resmi veri kaynağı (`ghcnd`, `dwd_daily`, `isd_lite` vb.) | Metin |
 | `station_name` / `country` / `bolge` | İstasyon adı, ülke kodu ve coğrafi bölge | Metin |
 | `latitude` / `longitude` / `elevation` | Enlem, boylam ve rakım | Derece / Metre |
