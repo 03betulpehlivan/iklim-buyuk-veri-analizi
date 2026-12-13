@@ -9,7 +9,7 @@
 | :--- | :--- | :--- | :--- |
 | Öğrenci 1 | **Rim** | Çok yıllı hava durumu veri setini hazırlar. | `01_veri_hazirlama/` |
 | Öğrenci 2 | **Betül** | Eksik istasyon/gün kayıtlarını temizler ve kalite kontrolü yapar. | `02_veri_temizleme/` |
-| Öğrenci 3 | *(Eklenecek)* | Spark ile bölge, yıl, ay ve istasyon bazlı aggregation yapar. | `03_spark_aggregation/` |
+| Öğrenci 3 | **Esra** | Spark ile bölge, yıl, ay ve istasyon bazlı aggregation yapar. | `03_spark_aggregation/` |
 | Öğrenci 4 | *(Eklenecek)* | Sıcaklık/yağış tahmini veya ekstrem olay sınıflandırması geliştirir. | `04_makine_ogrenmesi/` |
 | Öğrenci 5 | *(Eklenecek)* | Uzun dönem trend görselleştirmesi ve dosya formatı performans karşılaştırması yapar. | `05_gorsellestirme_benchmark/` |
 
