@@ -1,0 +1,36 @@
+kolon,station,istasyon_adi,tarih,deger,z
+temp,60725,Jendouba,2023-04-01,-45.1,-18.1
+temp,91754,Maopoopo Ile Futuna,2021-12-02,7.1,-17.6
+temp,08522,Funchal,2023-06-27,34.1,11.5
+temp,91753,Hihifo Ile Wallis,2025-05-08,17.3,-10.5
+temp,08522,Funchal,2016-08-09,34.4,10.2
+tmin,60765,Gabes,2025-05-30,-45.0,-17.7
+tmin,06239,F3,2018-12-06,-52.0,-17.6
+tmin,60750,Sfax El-Maou,2019-04-22,-45.0,-16.4
+tmin,08524,Porto Santo,2003-07-26,0.0,-16.2
+tmin,91754,Maopoopo Ile Futuna,2021-12-02,-6.5,-16.1
+tmax,16550,Capo Bellavista,2000-08-09,0.0,-11.2
+tmax,16464,Siracusa / Ciane,2025-03-26,54.7,10.9
+tmax,60005,La Palma / Aeropuerto,2008-04-26,36.6,9.6
+tmax,02416,Nolgård Airport,2022-10-31,43.5,9.1
+tmax,60005,La Palma / Aeropuerto,2007-07-30,38.4,8.9
+prcp,01008,Svalbard Lufthavn,2008-06-25,99.3,6.8
+prcp,01008,Svalbard Lufthavn,2019-05-02,89.9,6.8
+prcp,11406,Cheb,1995-03-07,150.9,6.0
+prcp,01008,Svalbard Lufthavn,2012-07-17,99.3,5.8
+prcp,11464,Milesovka,2019-01-31,150.1,5.8
+rhum,03165,Spadeadam,2006-12-29,32.0,-12.1
+rhum,07247,Romorantin,2018-11-17,1.0,-11.3
+rhum,02821,Kittila Sammaltunturi / Rauhala,2022-11-17,20.0,-11.3
+rhum,07020,La Hague,2020-08-12,1.0,-10.8
+rhum,07502,Cazaux,2019-11-23,1.0,-10.8
+wspd,15325,Sinaia,1997-07-28,47.5,15.0
+wspd,07497,Bourg-St-Maurice,2001-07-06,24.8,13.5
+wspd,15338,Oravita,1995-12-06,122.4,13.0
+wspd,08449,Rota,1998-07-14,81.7,12.5
+wspd,16059,Torino / Caselle,2014-10-22,34.8,12.0
+pres,10007,UFS Deutsche Bucht.,2004-08-19,915.2,-13.9
+pres,03214,Walney Island,1995-07-12,901.4,-12.6
+pres,10007,UFS Deutsche Bucht.,2004-10-25,878.4,-11.8
+pres,03384,Leconfield,1998-06-20,900.5,-10.2
+pres,03384,Leconfield,1998-06-21,900.5,-10.2

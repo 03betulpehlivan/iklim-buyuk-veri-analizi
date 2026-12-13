@@ -1,0 +1,490 @@
+kural,station,ihlal,station_name,country
+rhum_sifir,01115,33,Myken,NO
+rhum_sifir,EKHR0,14,Horns Rev A / Blåvand,DK
+rhum_sifir,06321,3,Euro Platform,NL
+rhum_sifir,EKGC0,2,Gorm C,DK
+temp_aralik_disi,02468,3208,Stora Spaansberget Spånsfäb,SE
+temp_aralik_disi,03162,688,Eskdalemuir,GB
+temp_aralik_disi,10038,496,Hohn,DE
+temp_aralik_disi,03377,401,Waddington,GB
+temp_aralik_disi,03075,308,Wick,GB
+temp_aralik_disi,03091,292,Aberdeen / Dyce,GB
+temp_aralik_disi,16258,271,Monte S. Angelo,IT
+temp_aralik_disi,03414,265,Shawbury,GB
+temp_aralik_disi,03026,259,Stornoway,GB
+temp_aralik_disi,03005,251,Lerwick,GB
+temp_aralik_disi,03302,204,Valley,GB
+temp_aralik_disi,17090,184,Sivas,TR
+temp_aralik_disi,11146,178,Sonnblick,AT
+temp_aralik_disi,10860,169,Ingolstadt,DE
+temp_aralik_disi,03808,162,Camborne,GB
+temp_aralik_disi,15360,131,Sulina,RO
+temp_aralik_disi,01098,107,Vardo,NO
+temp_aralik_disi,08433,98,Murcia / San Javier,ES
+temp_aralik_disi,08575,97,Braganca,PT
+temp_aralik_disi,08546,87,Porto / Serra Do Pilar,PT
+temp_aralik_disi,08522,62,Funchal,PT
+temp_aralik_disi,17074,51,Kastamonu,TR
+temp_aralik_disi,07510,48,Bordeaux / Merignac,FR
+temp_aralik_disi,03334,46,Manchester Airport,GB
+temp_aralik_disi,01152,43,Bodo Airport,NO
+temp_aralik_disi,14654,37,Sarajevo-Bejelave,BA
+temp_aralik_disi,02485,34,Stockholm Observatoriet,SE
+temp_aralik_disi,08219,33,Madri-Colmenar,ES
+temp_aralik_disi,08562,32,Beja,PT
+temp_aralik_disi,17240,30,Isparta,TR
+temp_aralik_disi,13461,30,Bar,ME
+temp_aralik_disi,17204,29,Mus,TR
+temp_aralik_disi,16022,28,Paganella,IT
+temp_aralik_disi,16134,28,Monte Cimone,IT
+temp_aralik_disi,07630,28,Toulouse / Blagnac,FR
+temp_aralik_disi,01403,27,Utsira Fyr,NO
+temp_aralik_disi,03969,25,Dublin Airport,IE
+temp_aralik_disi,13459,23,Niksic,ME
+temp_aralik_disi,07747,22,Perpignan,FR
+temp_aralik_disi,16090,21,Verona / Villafranca,IT
+temp_aralik_disi,07130,21,Rennes,FR
+temp_aralik_disi,06680,20,Saentis,CH
+temp_aralik_disi,07190,20,Strasbourg,FR
+temp_aralik_disi,02972,20,Turku,FI
+temp_aralik_disi,08306,18,Palma De Mallorca / Son San Juan,ES
+temp_aralik_disi,07480,18,Lyon / Bron,FR
+temp_aralik_disi,08535,17,Lisboa / Geof,PT
+temp_aralik_disi,06193,16,Hammer Odde,DK
+temp_aralik_disi,01007,16,New Alesund,NO
+temp_aralik_disi,02897,16,Kajaani,FI
+temp_aralik_disi,16550,15,Capo Bellavista,IT
+temp_aralik_disi,10334,15,Wunstorf,DE
+temp_aralik_disi,02911,13,Vaasa,FI
+temp_aralik_disi,02875,12,Oulu,FI
+temp_aralik_disi,11240,11,Graz Airport,AT
+temp_aralik_disi,01212,10,Ona II,NO
+temp_aralik_disi,07650,10,Marseille / Marignane,FR
+temp_aralik_disi,17099,10,Agri,TR
+temp_aralik_disi,02935,10,Jyvaskyla,FI
+temp_aralik_disi,08045,9,Vigo / Peinador,ES
+temp_aralik_disi,01373,8,Nesbyen-Todokk / Høva,NO
+temp_aralik_disi,06447,7,Uccle,BE
+temp_aralik_disi,60010,7,Izana,ES
+temp_aralik_disi,07222,7,Nantes,FR
+temp_aralik_disi,08285,7,Valencia,ES
+temp_aralik_disi,02929,7,Joensuu,FI
+temp_aralik_disi,03965,6,Birr,IE
+temp_aralik_disi,10853,6,Neuburg / Donau,DE
+temp_aralik_disi,10452,6,Braunlage,DE
+temp_aralik_disi,01238,5,Fokstua Ii,NO
+temp_aralik_disi,10505,5,Bonn-Hangelar,DE
+temp_aralik_disi,10532,5,Giessen,DE
+temp_aralik_disi,15023,5,Suceava / Salcea,RO
+temp_aralik_disi,02778,5,Punkaharju / Putikko,FI
+temp_aralik_disi,13363,5,Plevlja,RS
+temp_aralik_disi,15260,5,Sibiu,RO
+temp_aralik_disi,03953,4,Valentia Observatory,IE
+temp_aralik_disi,08314,4,Menorca / Mahon,ES
+temp_aralik_disi,10037,4,Schleswig-Jagel,DE
+temp_aralik_disi,03980,4,Malin Head,IE
+temp_aralik_disi,10954,4,Altenstadt,DE
+temp_aralik_disi,08549,3,Coimbra,PT
+temp_aralik_disi,15280,3,Vf. Omu,RO
+temp_aralik_disi,10765,3,Roth,DE
+temp_aralik_disi,16224,3,Vigna Di Valle,IT
+temp_aralik_disi,D3623,3,Nörvenich (Flugplatz),DE
+temp_aralik_disi,08184,3,Gerona / Costa Brava,ES
+temp_aralik_disi,08002,3,La Coruna / Alvedro,ES
+temp_aralik_disi,02590,3,Visby Airport,SE
+temp_aralik_disi,02287,3,Holmon,SE
+temp_aralik_disi,07149,3,Paris-Orly,FR
+temp_aralik_disi,10863,3,Weihenstephan,DE
+temp_aralik_disi,01001,3,Jan Mayen,NO
+temp_aralik_disi,08053,3,Ponferrada,ES
+temp_aralik_disi,15310,3,Galati,RO
+temp_aralik_disi,01015,2,Hekkingen Lighthouse,NO
+temp_aralik_disi,01028,2,Bjornoya,NO
+temp_aralik_disi,10618,2,Idar-Oberstein,DE
+temp_aralik_disi,10034,2,Eggebek,DE
+temp_aralik_disi,15090,2,Iasi,RO
+temp_aralik_disi,08021,2,Santander / Parayas,ES
+temp_aralik_disi,06260,2,De Bilt,NL
+temp_aralik_disi,07577,2,Montelimar,FR
+temp_aralik_disi,D2315,2,Holzdorf (Flugplatz),DE
+temp_aralik_disi,10856,2,Lechfeld,DE
+temp_aralik_disi,06717,2,Grand St. Bernard / Grand Saint Bernard,CH
+temp_aralik_disi,17022,2,Zonguldak,TR
+temp_aralik_disi,07690,2,Nice,FR
+temp_aralik_disi,10761,2,Weissenburg,DE
+temp_aralik_disi,08359,2,Alicante,ES
+temp_aralik_disi,10007,2,UFS Deutsche Bucht.,DE
+temp_aralik_disi,02958,2,Lappeenranta,FI
+temp_aralik_disi,03976,2,Belmullet,IE
+temp_aralik_disi,15450,2,Craiova,RO
+temp_aralik_disi,02836,2,Sodankyla,FI
+temp_aralik_disi,15292,2,Caransebes,RO
+temp_aralik_disi,15350,2,Buzau,RO
+temp_aralik_disi,02981,1,Uto,FI
+temp_aralik_disi,02288,1,Holmogadd,SE
+temp_aralik_disi,11012,1,Kremsmünster,AT
+temp_aralik_disi,02080,1,Karesuando,SE
+temp_aralik_disi,01008,1,Svalbard Lufthavn,NO
+temp_aralik_disi,07560,1,Mont Aigoual,FR
+temp_aralik_disi,60001,1,Hierro / Aeropuerto,ES
+temp_aralik_disi,15085,1,Bistrita,RO
+temp_aralik_disi,01026,1,Tromso,NO
+temp_aralik_disi,10558,1,Sonneberg-Neufang,DE
+temp_aralik_disi,08231,1,Cuenca,ES
+temp_aralik_disi,16560,1,Cagliari / Elmas,IT
+temp_aralik_disi,10963,1,Garmisch-Partenkirchen,DE
+temp_aralik_disi,08215,1,Navacerrada,ES
+temp_aralik_disi,10238,1,Bergen,DE
+temp_aralik_disi,10126,1,Wittmundhaven,DE
+temp_aralik_disi,60025,1,Tenerife Sur,ES
+temp_aralik_disi,10837,1,Laupheim,DE
+temp_aralik_disi,10514,1,Mendig,DE
+temp_aralik_disi,01465,1,Torungen Fyr,NO
+temp_aralik_disi,16723,1,Samos Airport,GR
+temp_aralik_disi,10404,1,Kalkar,DE
+temp_aralik_disi,08391,1,Sevilla / San Pablo,ES
+temp_aralik_disi,D4704,1,Sigmarszell-Zeisertsweiler,DE
+temp_aralik_disi,01317,1,Bergen / Florida,NO
+temp_aralik_disi,60035,1,Fuerteventura / Aeropuerto,ES
+temp_aralik_disi,10042,1,Olpenitz,DE
+temp_aralik_disi,14015,1,Ljubljana / Bezigrad,SI
+temp_aralik_disi,01384,1,Oslo (Gardermoen),NO
+temp_aralik_disi,D1666,1,Glücksburg-Meierwik,DE
+temp_aralik_disi,08055,1,Leon / Virgen Del Camino,ES
+temp_aralik_disi,01271,1,Trondheim / Vaernes,NO
+temp_aralik_disi,10335,1,Bueckeburg,DE
+temp_aralik_disi,10771,1,Kuemmersbruck,DE
+temp_aralik_disi,10172,1,Laage,DE
+temp_aralik_disi,06610,1,Payerne,CH
+temp_aralik_disi,10304,1,Meppen,DE
+temp_aralik_disi,07607,1,Mont-De-Marsan,FR
+temp_aralik_disi,07790,1,Bastia,FR
+temp_aralik_disi,02829,1,Hyvinkaa Mutila / Hyvinkäänkylä,FI
+temp_aralik_disi,11423,1,Primda,CZ
+temp_aralik_disi,11603,1,Liberec,CZ
+temp_aralik_disi,17080,1,Cankiri / H?d?rl?k,TR
+temp_aralik_disi,11406,1,Cheb,CZ
+temp_aralik_disi,08348,1,Ciudad Real,ES
+temp_aralik_disi,14008,1,Kredarica,SI
+temp_aralik_disi,02418,1,Karlstad Airport,SE
+temp_aralik_disi,02812,1,Ylitornio Meltosjarvi / Meltosjärvi,FI
+temp_aralik_disi,02823,1,Muonio,FI
+temp_aralik_disi,02835,1,Inari Nellim / Nellimö,FI
+temp_aralik_disi,06770,1,Lugano,CH
+temp_aralik_disi,08238,1,Tortosa,ES
+temp_aralik_disi,08410,1,Cordoba / Aeropuerto,ES
+temp_aralik_disi,11035,1,Wien / Hohe Warte,AT
+temp_aralik_disi,13168,1,Novi Sad Rimski Sancevi,RS
+temp_aralik_disi,11120,1,Innsbruck-Flughafen,AT
+temp_aralik_disi,02589,1,Gotska Sandon Lauters,SE
+temp_aralik_disi,07207,1,Le Talut,FR
+temp_aralik_disi,07255,1,Bourges,FR
+temp_aralik_disi,08014,1,Gijon,ES
+temp_aralik_disi,08420,1,Granada / Caserío Hospicio,ES
+temp_aralik_disi,10136,1,Nordholz,DE
+temp_aralik_disi,14652,1,Bjelasnica,BA
+temp_aralik_disi,15480,1,Constanta,RO
+temp_aralik_disi,60030,1,Gran Canaria - Canary Islands,ES
+temp_aralik_disi,60320,1,Ceuta,ES
+tmax_sinir_disi,13610,2,Kukes,AL
+tmax_sinir_disi,69146,2,Adana / ?ncirlik,TR
+tmax_sinir_disi,10755,1,Ansbach / Katterbach,DE
+tmax_sinir_disi,16008,1,S. Valentino Alla Muta,IT
+tmax_sinir_disi,ENBS0,1,Batsfjord / Straumen,NO
+tmax_sinir_disi,10619,1,Baumholder United States Army Air Field,DE
+tmax_sinir_disi,62405,1,Luxor,EG
+tmax_sinir_disi,02571,1,Norrkoping Airport,SE
+tmax_sinir_disi,07143,1,Chartres,FR
+tmax_sinir_disi,14554,1,Gradacac / Grada?ac,BA
+tmax_sinir_disi,60020,1,"Santa Cruz De Tene-Rife, Cmz",ES
+tmax_sinir_disi,EHPG0,1,P11-b (de Ruyter) (oil Platform) / Renesse,NL
+tmin_buyuk_tmax,03162,556,Eskdalemuir,GB
+tmin_buyuk_tmax,03377,214,Waddington,GB
+tmin_buyuk_tmax,03005,189,Lerwick,GB
+tmin_buyuk_tmax,17090,184,Sivas,TR
+tmin_buyuk_tmax,03075,169,Wick,GB
+tmin_buyuk_tmax,03026,138,Stornoway,GB
+tmin_buyuk_tmax,03302,130,Valley,GB
+tmin_buyuk_tmax,03808,127,Camborne,GB
+tmin_buyuk_tmax,03414,109,Shawbury,GB
+tmin_buyuk_tmax,03091,100,Aberdeen / Dyce,GB
+tmin_buyuk_tmax,15085,95,Bistrita,RO
+tmin_buyuk_tmax,16258,82,Monte S. Angelo,IT
+tmin_buyuk_tmax,17074,68,Kastamonu,TR
+tmin_buyuk_tmax,17240,28,Isparta,TR
+tmin_buyuk_tmax,03334,24,Manchester Airport,GB
+tmin_buyuk_tmax,08575,19,Braganca,PT
+tmin_buyuk_tmax,14654,13,Sarajevo-Bejelave,BA
+tmin_buyuk_tmax,08546,12,Porto / Serra Do Pilar,PT
+tmin_buyuk_tmax,08535,11,Lisboa / Geof,PT
+tmin_buyuk_tmax,08549,11,Coimbra,PT
+tmin_buyuk_tmax,08562,10,Beja,PT
+tmin_buyuk_tmax,13461,8,Bar,ME
+tmin_buyuk_tmax,11146,3,Sonnblick,AT
+tmin_buyuk_tmax,13459,3,Niksic,ME
+tmin_buyuk_tmax,08522,2,Funchal,PT
+tmin_buyuk_tmax,16550,1,Capo Bellavista,IT
+tmin_buyuk_tmax,16090,1,Verona / Villafranca,IT
+tmin_buyuk_tmax,16022,1,Paganella,IT
+tmin_buyuk_tmax,10963,1,Garmisch-Partenkirchen,DE
+tmin_buyuk_tmax,06193,1,Hammer Odde,DK
+tmin_buyuk_tmax,16723,1,Samos Airport,GR
+tmin_buyuk_tmax,16134,1,Monte Cimone,IT
+tmin_buyuk_tmax,03980,1,Malin Head,IE
+tmin_buyuk_tmax,03797,1,Manston,GB
+tmin_buyuk_tmax,11423,1,Primda,CZ
+tmin_buyuk_tmax,13168,1,Novi Sad Rimski Sancevi,RS
+tmin_buyuk_tmax,15280,1,Vf. Omu,RO
+tmin_buyuk_tmax,14652,1,Bjelasnica,BA
+tmin_sinir_disi,01152,2,Bodo Airport,NO
+tmin_sinir_disi,02512,1,Goteborg Save Airport,SE
+tmin_sinir_disi,ENNO0,1,Notodden / Sem,NO
+tsun_gun_uzunlugunu_asiyor,11190,9,Eisenstadt,AT
+tsun_gun_uzunlugunu_asiyor,11036,6,Wien / Schwechat,AT
+tsun_gun_uzunlugunu_asiyor,11343,5,Sonnblick,AT
+tsun_gun_uzunlugunu_asiyor,11012,5,Kremsmünster,AT
+tsun_gun_uzunlugunu_asiyor,11035,5,Wien / Hohe Warte,AT
+tsun_gun_uzunlugunu_asiyor,11010,5,Linz / Hörsching,AT
+tsun_gun_uzunlugunu_asiyor,11150,4,Salzburg,AT
+tsun_gun_uzunlugunu_asiyor,11240,4,Graz Airport,AT
+tsun_gun_uzunlugunu_asiyor,11022,4,Retz,AT
+tsun_gun_uzunlugunu_asiyor,11101,4,Bregenz,AT
+tsun_gun_uzunlugunu_asiyor,11157,4,Aigen im Ennstal,AT
+tsun_gun_uzunlugunu_asiyor,11244,4,Bad Gleichenberg,AT
+tsun_gun_uzunlugunu_asiyor,11155,3,Feuerkogel,AT
+tsun_gun_uzunlugunu_asiyor,11171,3,Mariazell,AT
+tsun_gun_uzunlugunu_asiyor,11331,3,Klagenfurt Flughafen,AT
+tsun_gun_uzunlugunu_asiyor,10044,2,Leuchtturm Kiel,DE
+tsun_gun_uzunlugunu_asiyor,10796,2,Zwiesel,DE
+tsun_gun_uzunlugunu_asiyor,10037,2,Schleswig-Jagel,DE
+tsun_gun_uzunlugunu_asiyor,10505,2,Bonn-Hangelar,DE
+tsun_gun_uzunlugunu_asiyor,10827,2,Messstetten,DE
+tsun_gun_uzunlugunu_asiyor,15480,2,Constanta,RO
+tsun_gun_uzunlugunu_asiyor,11126,2,Patscherkofel,AT
+tsun_gun_uzunlugunu_asiyor,11130,2,Kufstein,AT
+tsun_gun_uzunlugunu_asiyor,01452,2,Kristiansand / Kjevik,NO
+tsun_gun_uzunlugunu_asiyor,10453,1,Brocken,DE
+tsun_gun_uzunlugunu_asiyor,10803,1,Freiburg,DE
+tsun_gun_uzunlugunu_asiyor,D2932,1,Leipzig/Halle,DE
+tsun_gun_uzunlugunu_asiyor,10704,1,Berus,DE
+tsun_gun_uzunlugunu_asiyor,10724,1,Weinbiet,DE
+tsun_gun_uzunlugunu_asiyor,10706,1,Tholey,DE
+tsun_gun_uzunlugunu_asiyor,10645,1,Breitsol,DE
+tsun_gun_uzunlugunu_asiyor,10736,1,Muehlacker,DE
+tsun_gun_uzunlugunu_asiyor,D3490,1,"Neuenahr, Bad-Ahrweiler",DE
+tsun_gun_uzunlugunu_asiyor,10791,1,Grosser Arber,DE
+tsun_gun_uzunlugunu_asiyor,10312,1,Munster / Klein Haltern,DE
+tsun_gun_uzunlugunu_asiyor,10658,1,Bad Kissingen,DE
+tsun_gun_uzunlugunu_asiyor,10761,1,Weissenburg,DE
+tsun_gun_uzunlugunu_asiyor,10863,1,Weihenstephan,DE
+tsun_gun_uzunlugunu_asiyor,15150,1,Bacau,RO
+tsun_gun_uzunlugunu_asiyor,15200,1,Arad,RO
+tsun_gun_uzunlugunu_asiyor,10424,1,Werl / Sönnern,DE
+tsun_gun_uzunlugunu_asiyor,11121,1,Innsbruck,AT
+tsun_gun_uzunlugunu_asiyor,16158,1,Pisa / S. Giusto,IT
+wpgt_sinir_disi,08449,1,Rota,ES
+wspd_buyuk_wpgt,01488,1137,Oslo / Fornebu,NO
+wspd_buyuk_wpgt,02705,468,Pelkosenniemi Pyhatunturi,FI
+wspd_buyuk_wpgt,17090,435,Sivas,TR
+wspd_buyuk_wpgt,02820,356,Kittila Laukukero / Ylikyrö,FI
+wspd_buyuk_wpgt,15625,188,Plovdiv,BG
+wspd_buyuk_wpgt,14652,179,Bjelasnica,BA
+wspd_buyuk_wpgt,02701,166,Kilpisjarvi Saana,FI
+wspd_buyuk_wpgt,02868,119,Kuusamo Rukatunturi,FI
+wspd_buyuk_wpgt,02821,100,Kittila Sammaltunturi / Rauhala,FI
+wspd_buyuk_wpgt,02919,69,Ilomantsi,FI
+wspd_buyuk_wpgt,16120,68,Genova / Sestri,IT
+wspd_buyuk_wpgt,ENHE0,66,Heidrun,NO
+wspd_buyuk_wpgt,02888,52,Inari Seitalaassa,FI
+wspd_buyuk_wpgt,15481,46,Kogalniceanu,RO
+wspd_buyuk_wpgt,16072,39,Monte Bisbino,IT
+wspd_buyuk_wpgt,01234,39,Orkdal Thamshamn,NO
+wspd_buyuk_wpgt,01217,38,Molde / Aro,NO
+wspd_buyuk_wpgt,01329,32,Kvamsoy / Steinstø,NO
+wspd_buyuk_wpgt,15614,30,Sofia Observ.,BG
+wspd_buyuk_wpgt,02259,27,Kramfors Airport,SE
+wspd_buyuk_wpgt,02719,27,Sodankyla Lokka,FI
+wspd_buyuk_wpgt,ENOA0,26,Oseberg / Oseberga,NO
+wspd_buyuk_wpgt,01232,22,Vinjeora II,NO
+wspd_buyuk_wpgt,02817,22,Inari Saariselka Aws / Kaunispää,FI
+wspd_buyuk_wpgt,ENSF0,21,Statfjord Oil Rig,NO
+wspd_buyuk_wpgt,03065,17,Cairngorm,GB
+wspd_buyuk_wpgt,16136,16,Passo Porretta,IT
+wspd_buyuk_wpgt,01237,15,Fokstua II,NO
+wspd_buyuk_wpgt,02800,15,Nahkiainen / Hirvasperä,FI
+wspd_buyuk_wpgt,ENGC0,15,Gullfaks C / Gullfax,NO
+wspd_buyuk_wpgt,16550,13,Capo Bellavista,IT
+wspd_buyuk_wpgt,03715,13,Cardiff-Wales Airport,GB
+wspd_buyuk_wpgt,01364,13,Geilo-Geilostolen,NO
+wspd_buyuk_wpgt,02873,13,Marjaniem / Marjaniemi,FI
+wspd_buyuk_wpgt,01046,13,Sorkjosen,NO
+wspd_buyuk_wpgt,02818,13,Inari Rajajooseppi / Livana,FI
+wspd_buyuk_wpgt,02920,13,Pietarsaari Kallan / Jovarpet,FI
+wspd_buyuk_wpgt,02863,12,Kemi I,FI
+wspd_buyuk_wpgt,02805,12,Kevo,FI
+wspd_buyuk_wpgt,02987,12,Kallbadagrund,FI
+wspd_buyuk_wpgt,02761,12,Rauma Kylmapihlaja / Rihtniemi,FI
+wspd_buyuk_wpgt,01045,11,Nordstraum I Kvaenangen,NO
+wspd_buyuk_wpgt,02979,11,Bogskar / Bråttö,FI
+wspd_buyuk_wpgt,01147,10,Susendal-Bjormo,NO
+wspd_buyuk_wpgt,EHMG0,10,L9-ff-1 (oil Platform) / West aan Zee,NL
+wspd_buyuk_wpgt,02044,10,Kiruna Airport,SE
+wspd_buyuk_wpgt,14442,10,Knin,HR
+wspd_buyuk_wpgt,01105,9,Skomvaer Fyr / Nes,NO
+wspd_buyuk_wpgt,02793,9,Liperi Tuiskavanluoto / Hepokangas,FI
+wspd_buyuk_wpgt,01162,9,Storkmarknes Airport,NO
+wspd_buyuk_wpgt,01293,9,Meraker-Egge / Nustad,NO
+wspd_buyuk_wpgt,02980,8,Nyhamn,FI
+wspd_buyuk_wpgt,ENBL0,8,Forde / Førde,NO
+wspd_buyuk_wpgt,01389,7,Haugedalshogda,NO
+wspd_buyuk_wpgt,EHJR0,7,K13-a (oil Platform),NL
+wspd_buyuk_wpgt,02049,7,Gallivare Airport,SE
+wspd_buyuk_wpgt,02849,6,Salla / Isola,FI
+wspd_buyuk_wpgt,EHMA0,6,Awg-1 (oil Platform) / 't Schoor,NL
+wspd_buyuk_wpgt,02746,6,Hanko Tulliniemi,FI
+wspd_buyuk_wpgt,D0312,6,Baumgarten,DE
+wspd_buyuk_wpgt,01016,6,Senja-Grasmyrskogen,NO
+wspd_buyuk_wpgt,11244,6,Bad Gleichenberg,AT
+wspd_buyuk_wpgt,08227,6,Madrid / Torrejon,ES
+wspd_buyuk_wpgt,08449,5,Rota,ES
+wspd_buyuk_wpgt,01357,5,Fortun,NO
+wspd_buyuk_wpgt,02964,5,Kustavi Isokari / Lyökki,FI
+wspd_buyuk_wpgt,07680,4,St-Raphael,FR
+wspd_buyuk_wpgt,02991,4,Porvoo Emasalo / Boviken,FI
+wspd_buyuk_wpgt,01345,4,Olden-Vangberg Årheim,NO
+wspd_buyuk_wpgt,02747,4,Turku Rajakari,FI
+wspd_buyuk_wpgt,02862,4,Kemi Ajos / Karihaara,FI
+wspd_buyuk_wpgt,14474,4,Dubrovnik / Cilipi,HR
+wspd_buyuk_wpgt,EHKV0,4,K14-fa-1c (oil Platform),NL
+wspd_buyuk_wpgt,14654,4,Sarajevo-Bejelave,BA
+wspd_buyuk_wpgt,01230,4,Aursjoen / Bjorli,NO
+wspd_buyuk_wpgt,01015,4,Hekkingen Lighthouse,NO
+wspd_buyuk_wpgt,10426,4,Paderborn / Lippstadt,DE
+wspd_buyuk_wpgt,07249,4,Orleans,FR
+wspd_buyuk_wpgt,13388,3,Nis,RS
+wspd_buyuk_wpgt,02721,3,Kokkola Tankar Finholm,FI
+wspd_buyuk_wpgt,01464,3,Landvik / Tjore,NO
+wspd_buyuk_wpgt,EHDV0,3,D15-fa-1 (oil Platform),NL
+wspd_buyuk_wpgt,01062,3,Hopen,NO
+wspd_buyuk_wpgt,07157,3,Paris-Aeroport Charles De Gaulle,FR
+wspd_buyuk_wpgt,16650,3,Limnos Airport,GR
+wspd_buyuk_wpgt,08515,2,Santa Maria Acores,PT
+wspd_buyuk_wpgt,02952,2,Pori,FI
+wspd_buyuk_wpgt,01008,2,Svalbard Lufthavn,NO
+wspd_buyuk_wpgt,01218,2,Tafjord,NO
+wspd_buyuk_wpgt,01368,2,Fagernes Leirin,NO
+wspd_buyuk_wpgt,02872,2,Raahe Lapaluoto,FI
+wspd_buyuk_wpgt,01289,2,Roros Lufthavn,NO
+wspd_buyuk_wpgt,07486,2,Grenoble / St. Geoirs,FR
+wspd_buyuk_wpgt,01310,2,Floro,NO
+wspd_buyuk_wpgt,02743,2,Dragsfjard Vano Holma,FI
+wspd_buyuk_wpgt,02827,2,Inari Vayla / Väylä,FI
+wspd_buyuk_wpgt,16765,2,Karpathos Airport,GR
+wspd_buyuk_wpgt,01116,2,Sandnessjoen Airport,NO
+wspd_buyuk_wpgt,ESNV0,2,Vilhelmina / Forsnäs,SE
+wspd_buyuk_wpgt,01097,2,Svartnes,NO
+wspd_buyuk_wpgt,02604,2,Halmstad Swedish Air Force Base,SE
+wspd_buyuk_wpgt,01422,2,Fister_sigmundstad,NO
+wspd_buyuk_wpgt,01468,2,Kongsvinger / Holt,NO
+wspd_buyuk_wpgt,02993,2,Market,FI
+wspd_buyuk_wpgt,02636,2,Malmo Sturup Airport,SE
+wspd_buyuk_wpgt,07354,2,Chateauroux,FR
+wspd_buyuk_wpgt,11331,2,Klagenfurt Flughafen,AT
+wspd_buyuk_wpgt,07038,2,Evreux,FR
+wspd_buyuk_wpgt,07055,2,Beauvais,FR
+wspd_buyuk_wpgt,13367,2,Zlatibor,RS
+wspd_buyuk_wpgt,15655,2,Burgas,BG
+wspd_buyuk_wpgt,10291,1,Angermuende,DE
+wspd_buyuk_wpgt,10929,1,Konstanz,DE
+wspd_buyuk_wpgt,10368,1,Wiesenburg,DE
+wspd_buyuk_wpgt,10490,1,Doberlug-Kirchhain,DE
+wspd_buyuk_wpgt,10280,1,Neubrandenburg,DE
+wspd_buyuk_wpgt,10264,1,Marnitz,DE
+wspd_buyuk_wpgt,10675,1,Bamberg,DE
+wspd_buyuk_wpgt,10865,1,München,DE
+wspd_buyuk_wpgt,10866,1,Munich Airport,DE
+wspd_buyuk_wpgt,10046,1,Kiel / Holtenau,DE
+wspd_buyuk_wpgt,10034,1,Eggebek,DE
+wspd_buyuk_wpgt,10544,1,Wasserkuppe,DE
+wspd_buyuk_wpgt,10466,1,Halle-Kroellwitz,DE
+wspd_buyuk_wpgt,10575,1,Aue,DE
+wspd_buyuk_wpgt,10837,1,Laupheim,DE
+wspd_buyuk_wpgt,16242,1,Roma Fiumicino,IT
+wspd_buyuk_wpgt,16434,1,Prizzi,IT
+wspd_buyuk_wpgt,01205,1,Svinoy Lighthouse,NO
+wspd_buyuk_wpgt,01375,1,Kvitfjell,NO
+wspd_buyuk_wpgt,01412,1,Obrestad,NO
+wspd_buyuk_wpgt,01440,1,Hylestad-Brokke / Dysje,NO
+wspd_buyuk_wpgt,02717,1,Kittila Pokka,FI
+wspd_buyuk_wpgt,02781,1,Strommingsbadan / Bredhällan,FI
+wspd_buyuk_wpgt,02795,1,Helsinki Harmaja / Suomenlinna,FI
+wspd_buyuk_wpgt,02825,1,Utsjoki Nuorgam / Polmak,FI
+wspd_buyuk_wpgt,02910,1,Valassaaret,FI
+wspd_buyuk_wpgt,07670,1,Porquerolles,FR
+wspd_buyuk_wpgt,10439,1,Fritzlar,DE
+wspd_buyuk_wpgt,12115,1,Ustka,PL
+wspd_buyuk_wpgt,13274,1,Beograd,RS
+wspd_buyuk_wpgt,13389,1,Leskovac,RS
+wspd_buyuk_wpgt,ESKM0,1,Siljan / Vinäs,SE
+wspd_buyuk_wpgt,02844,1,Pello,FI
+wspd_buyuk_wpgt,03059,1,Inverness / Dalcross,GB
+wspd_buyuk_wpgt,03917,1,Belfast / Aldergrove Airport,GB
+wspd_buyuk_wpgt,EHJA0,1,J6-a (oil Platform),NL
+wspd_buyuk_wpgt,EHQE0,1,Hoorn-a (oil Platform) / Petten,NL
+wspd_buyuk_wpgt,01490,1,Tryvasshogda Ii,NO
+wspd_buyuk_wpgt,02726,1,Enontekio Nakkala,FI
+wspd_buyuk_wpgt,02903,1,Kruunupyy,FI
+wspd_buyuk_wpgt,02907,1,Ulkokalla,FI
+wspd_buyuk_wpgt,13262,1,Loznica,RS
+wspd_buyuk_wpgt,13489,1,Vranje,RS
+wspd_buyuk_wpgt,14542,1,Banja Luka,BA
+wspd_buyuk_wpgt,ENBS0,1,Batsfjord / Straumen,NO
+wspd_buyuk_wpgt,ESND0,1,Sveg / Byn,SE
+wspd_buyuk_wpgt,ESUT0,1,Hemavan Tarnaby,SE
+wspd_buyuk_wpgt,02845,1,Rovaniemi,FI
+wspd_buyuk_wpgt,01346,1,Midtstova Vatnahalsen,NO
+wspd_buyuk_wpgt,02732,1,Kuopio Ritoniemi,FI
+wspd_buyuk_wpgt,02752,1,Kristiinankaupungin Majakka Furuviken,FI
+wspd_buyuk_wpgt,02876,1,Oulu Vihreasaari / Holstinmäki,FI
+wspd_buyuk_wpgt,03334,1,Manchester Airport,GB
+wspd_buyuk_wpgt,03379,1,Cranwell,GB
+wspd_buyuk_wpgt,06242,1,Vlieland,NL
+wspd_buyuk_wpgt,06330,1,Hoek Van Holland,NL
+wspd_buyuk_wpgt,07020,1,La Hague,FR
+wspd_buyuk_wpgt,07024,1,Cherbourg / Maupertus,FR
+wspd_buyuk_wpgt,07379,1,Saint-Yan,FR
+wspd_buyuk_wpgt,07491,1,Chambery / Aix-Les-Bains,FR
+wspd_buyuk_wpgt,07790,1,Bastia,FR
+wspd_buyuk_wpgt,15260,1,Sibiu,RO
+wspd_buyuk_wpgt,01152,1,Bodo Airport,NO
+wspd_buyuk_wpgt,01161,1,Svolvaer Airport,NO
+wspd_buyuk_wpgt,01210,1,Alesund / Vigra,NO
+wspd_buyuk_wpgt,01340,1,Fet I Eidfjord / Garden,NO
+wspd_buyuk_wpgt,01450,1,Mosstrand Ii,NO
+wspd_buyuk_wpgt,02366,1,Sundsvall-Harnosand Airport,SE
+wspd_buyuk_wpgt,02460,1,Stockholm Arlanda Airport,SE
+wspd_buyuk_wpgt,02970,1,Mariehamn / Aland Island,FI
+wspd_buyuk_wpgt,03062,1,Tain Range,GB
+wspd_buyuk_wpgt,03160,1,Edinburgh Airport,GB
+wspd_buyuk_wpgt,07040,1,Dieppe,FR
+wspd_buyuk_wpgt,07070,1,Reims,FR
+wspd_buyuk_wpgt,07169,1,St-Dizier,FR
+wspd_buyuk_wpgt,07205,1,Lann Bihoue,FR
+wspd_buyuk_wpgt,08025,1,Bilbao / Sondica,ES
+wspd_buyuk_wpgt,08080,1,Vitoria,ES
+wspd_buyuk_wpgt,08160,1,Zaragoza / Aeropuerto,ES
+wspd_buyuk_wpgt,08524,1,Porto Santo,PT
+wspd_buyuk_wpgt,10038,1,Hohn,DE
+wspd_buyuk_wpgt,10334,1,Wunstorf,DE
+wspd_buyuk_wpgt,10607,1,Spangdahlem,DE
+wspd_buyuk_wpgt,12120,1,Leba,PL
+wspd_buyuk_wpgt,12560,1,Katowice,PL
+wspd_buyuk_wpgt,13183,1,Vrsac,RS
+wspd_buyuk_wpgt,13462,1,Podgorica / Golubovci,ME
+wspd_buyuk_wpgt,14648,1,Mostar,BA
+wspd_buyuk_wpgt,16158,1,Pisa / S. Giusto,IT
+wspd_buyuk_wpgt,16746,1,Souda Airport,GR
+wspd_buyuk_wpgt,17195,1,Kayseri / Erkilet,TR
+wspd_buyuk_wpgt,17300,1,Antalya,TR
+wspd_buyuk_wpgt,17600,1,Paphos Airport,CY
+wspd_buyuk_wpgt,01043,1,Loppa,NO

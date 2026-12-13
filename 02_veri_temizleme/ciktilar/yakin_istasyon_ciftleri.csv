@@ -1,0 +1,104 @@
+ist_a,ist_b,ad_a,ad_b,mesafe_km,gun_a,gun_b,ortak_gun,tmax_ortak,tmax_ayni_%,prcp_yagisli_ortak,prcp_ayni_%,olasi_kopya
+01004,01007,New Alesund II,New Alesund,0.0,154,11308,154,139,2.2,75,4.0,False
+01026,01027,Tromso,Tromso-holt / Åsgård,1.099,11323,5021,5021,4822,3.9,1292,1.2,False
+01051,01058,Suolovuopmi,Suolovuopmi Lulit / Masi,0.436,2383,6711,161,161,25.5,97,26.8,False
+01139,ENVR0,Vaeroy Airport,Værøy / Vaeroy / Røsnesvåg,0.339,0,4706,0,0,,0,,False
+01359,01364,Geilo,Geilo-Geilostolen,1.907,5615,4769,4123,3624,1.1,454,13.2,False
+01385,ENHA0,Hamer Stavberg / Stavsberg,Hamar / Stavsberg,0.191,6814,0,0,0,,0,,False
+01426,01427,Lista Fyr,Lista Fyr,0.0,4082,7543,3917,3513,8.5,276,53.3,False
+01452,01453,Kristiansand / Kjevik,Kristiansand / Kjevik,1.857,7297,3650,3649,3211,2.3,117,0.9,False
+02000,02630,Ljungbyhed Svenstorp Airport,Ljungbyhed Airport,0.367,7266,161,161,161,6.2,57,10.5,False
+02196,02880,Haparanda,Tornio Torppi,1.87,9924,3722,3313,2609,2.5,1168,5.1,False
+02416,02418,Nolgård Airport,Karlstad Airport,0.768,7628,3786,2978,2891,13.1,456,36.2,False
+02526,02527,Goteborg Landvetter Airport,Goteborg Landvetter,0.0,10382,2709,2707,2699,3.0,73,2.7,False
+02571,02574,Norrkoping Airport,Smhi,0.0,7848,2709,2696,2685,5.1,68,1.5,False
+02584,02589,Gotska Sandon,Gotska Sandon Lauters,0.636,7092,10972,6741,6741,6.7,1983,12.0,False
+02607,ESTA0,Angelholm Airport,Angelholm / Barkåkra,0.0,7737,2151,2151,2140,40.7,506,13.0,False
+02641,02648,Vaxjo Airport,Vaxjo Telestad,0.403,8934,2709,2709,2709,3.1,77,1.3,False
+02753,02942,Kankaanpaa Niinisalo,Niinisalo,1.857,6157,11323,6157,5737,6.9,1127,2.7,False
+02851,02875,Oulusalo Pellonpaa / Järvenpää,Oulu,0.782,4120,11309,4110,3890,8.2,715,74.7,False
+02956,02966,Kouvola Utti Lentoportintie,Utti,1.158,3963,8531,3945,3607,23.5,504,81.3,False
+03135,03136,Prestwick Airport,Prestwick Rnas,1.857,10602,2891,2891,2878,9.3,945,3.7,False
+03220,03222,Carlisle,Carlisle,1.067,2891,977,977,977,3.8,345,1.4,False
+03264,03265,Topcliffe / Dalton,Topcliffe,0.68,7200,2709,2667,2657,3.7,110,3.6,False
+03628,EGTG0,Filton / Charlton,Bristol / Filton,0.716,2878,1840,699,689,26.3,97,3.1,False
+03766,03768,Farnborough Military,Farnborough,0.0,162,10953,162,162,5.6,93,8.6,False
+06022,EKTE0,Tyra Oest,Tyra E,0.55,913,3057,55,35,5.7,0,,False
+06310,EHFS0,Vlissingen,Vlissingen / Westhoek,0.0,11323,7575,7575,6908,7.8,1211,1.4,False
+06319,06323,Westdorpe Aws,Wilhelminadorp Aws,0.0,8727,7319,7288,6427,7.7,1077,97.4,True
+06476,EBSH0,St-Hubert,Saint-Hubert / St Hubert / Plaine Haie,0.422,6635,5541,5511,4807,12.6,788,13.8,False
+06612,LSGC0,La Chaux-De-Fonds,Les Eplatures,0.483,2709,5484,2702,2656,4.1,99,2.0,False
+06630,LSZB0,Bern-Belp,Bern / Bern - Belp Airport,0.345,2709,5496,2701,2664,0.9,100,3.0,False
+06792,LSZS0,Samedam-Flugplatz,Samedan,0.27,2709,3689,2699,2636,3.0,80,0.0,False
+07015,KQIH0,Lille,Chievres / Vendeville,1.459,10957,964,964,964,2.9,667,1.0,False
+07053,LFPT0,Cormeilles / Boissy-l'Aillerie,Cormeilles / Pontoise-Cormeilles-en-Vexin / Boissy-l'Aillerie,1.577,1804,6048,1804,1804,3.9,1000,34.4,False
+07059,LFAQ0,Amiens / Bécordel-Bécourt,Albert / Bécordel-Bécourt,0.446,5380,6516,5339,4626,8.2,589,21.4,False
+07072,LFQA0,Mourmelon-le-Grand,Reims-Prunay / Sillery,0.146,4191,4927,4148,3943,4.5,533,11.3,False
+07476,07563,Avignon / Noves,Avignon / Morières-lès-Avignon,1.283,7718,7364,7344,6588,8.8,373,38.9,False
+07628,LFBR0,Muret-lherm / Labastidette,Muret / Labastidette,0.418,5373,3317,3298,3070,16.4,616,17.5,False
+07638,LFMU0,Beziers Vias / Portiragnes,Beziers / Portiragnes,0.621,7375,7413,7232,6432,8.9,322,4.3,False
+08000,08521,Água de Pena,Funchal / S. Catarina,1.882,7878,9874,6540,6198,7.5,699,27.2,False
+08397,69669,Moron De La Frontera,Moron / Cortijo de Palomo,1.857,10697,165,165,162,2.5,42,4.8,False
+08536,08579,Lisboa / Portela,Lisboa / Gago Coutinho,0.0,9500,2721,2721,2721,5.1,397,42.3,False
+10033,D1666,Gluecksburg / Meierwik,Glücksburg-Meierwik,0.764,6106,11321,6106,4691,66.5,1595,0.9,False
+10046,EDHK0,Kiel / Holtenau,Kiel / Schusterkrug,0.338,11183,2006,2006,2001,2.5,1015,0.9,False
+10063,10067,Puttgarden,Marienleuchte,1.072,3219,1136,162,159,3.1,65,1.5,False
+10200,10203,Emden,Emden / Hafen,1.108,10411,2709,2709,2709,1.1,979,0.9,False
+10210,D1503,Friesoythe-Altenoythe,Friesoythe-Altenoythe,0.5,2892,9223,2892,2888,8.3,1669,18.9,False
+10234,EDXQ0,Rotenburg / Rohtenburg / Luhne,Rotenburg (Wumme),0.619,2734,9527,2734,2733,3.2,926,1.2,False
+10312,D0342,Munster / Klein Haltern,Belm,0.166,2890,5510,2890,2885,8.3,1669,17.3,False
+10382,ETNB0,Berlin / Tegel,Berlin / Reinickendorf,0.0,11323,0,0,0,,0,,False
+10424,D5480,Werl / Sönnern,Werl,0.181,3369,8149,3369,3349,19.5,1881,28.8,False
+10452,D0656,Braunlage,Braunlage,1.11,11245,11317,11245,11245,100.0,6387,99.7,True
+10460,D0198,Artern,Artern,1.125,2940,11323,2940,2937,8.1,1463,22.4,False
+10476,D2315,Holzdorf,Holzdorf (Flugplatz),1.155,5424,10567,5416,3440,77.9,1511,1.5,False
+10502,D3623,Noervenich,Nörvenich (Flugplatz),0.63,6074,11322,6074,3604,80.9,1573,1.1,False
+10536,D1526,Fulda Usa  Af,Fulda-Horas,1.883,2710,9247,2710,2710,1.9,857,0.9,False
+10552,D4501,Schmuecke,Schmücke,0.543,2938,11312,2938,2934,14.7,1724,16.8,False
+10571,10614,Kindsbach / Landstuhl,Ramstein Air Base,0.367,2596,11051,2588,2440,3.0,267,50.6,False
+10577,D0853,Chemnitz,Chemnitz,1.037,2937,11323,2937,2934,7.8,1574,18.7,False
+10733,BSK0Z,Waibstadt,Waibstadt/schwarzbach,0.898,6728,3577,3261,159,3.1,1815,4.2,False
+10734,69090,Heidelberg,Heidelberg / Eppelheim,0.0,7730,927,228,228,56.6,125,21.6,False
+10863,D5404,Weihenstephan,Weihenstephan-Dürnast,0.486,9809,10006,9809,9809,100.0,4712,100.0,True
+11010,11011,Linz / Hörsching,Horsching Aus-Afb,0.0,10414,163,163,160,2.5,80,0.0,False
+11120,11121,Innsbruck-Flughafen,Innsbruck,1.058,11323,2534,2534,2500,1.1,1361,1.2,False
+11143,11144,Zell Am See Airport,Zell am See,1.136,4325,2892,2418,2418,1.6,836,77.6,False
+11146,11343,Sonnblick,Sonnblick,0.736,11323,5604,5604,5072,45.5,3247,4.1,False
+11182,LOXN0,Wiener Neustadt,Wiener Neustadt West / Wr. Neustadt West / Theresienfeld,0.833,2407,1805,1722,1721,2.3,84,1.2,False
+11212,11265,Villacheralpe,Villacher Alpe,1.063,6124,2529,2221,2197,2.0,86,0.0,False
+11231,11331,Klagenfurt,Klagenfurt Flughafen,1.16,10768,2534,2534,2501,6.7,520,1.3,False
+11244,11245,Bad Gleichenberg,Bad Gleichenberg,0.0,2528,2407,2215,2188,3.5,71,0.0,False
+12205,EPSD0,Szczecin,Szczecin-D?bie / Zdroje,1.434,10257,9547,8651,7687,12.1,760,3.4,False
+12560,EPKM0,Katowice,Katowice / Brynów,0.538,3612,9694,3603,3190,5.6,736,15.4,False
+13116,14317,Rijeka / Omisalj,Rijeka / Omisalj,0.0,3064,2721,2584,2541,22.4,596,96.5,True
+13228,14528,Bihac,Bihac,0.0,162,2721,162,160,1.9,69,7.2,False
+13242,14542,Banja Luka,Banja Luka,0.0,6989,7029,5214,3977,2.5,710,36.9,False
+13257,14557,Tuzla,Tuzla,0.0,3354,6578,2957,2513,42.8,767,39.4,False
+13348,14648,Mostar,Mostar,0.0,6931,7610,5745,4386,5.3,853,10.7,False
+13348,69731,Mostar,Mostar / Balinovac,1.375,6931,1078,1078,1071,0.5,492,13.8,False
+13353,14653,Sarajevo,Sarajevo-Butmir,0.0,9410,2710,2604,2557,2.2,80,1.2,False
+13601,13615,Tirana-La Praka / Yzberish,Tirana,1.394,1806,9738,1806,1803,10.2,552,96.4,True
+14549,69167,Zenica,Zenica / Ri?ice,1.636,2890,1089,1089,1089,0.5,360,16.1,False
+14648,69731,Mostar,Mostar / Balinovac,1.375,7610,1078,1078,1073,1.0,484,0.8,False
+15491,15535,Giurgiu,Rousse,1.857,3811,358,358,357,19.6,166,70.5,False
+16036,16037,Aviano,Aviano Usaf,1.289,3964,2350,997,243,11.5,72,8.3,False
+16036,KQHK0,Aviano,Aviano / La Roiata,0.0,3964,1459,1459,1382,1.5,302,20.2,False
+16037,KQHK0,Aviano Usaf,Aviano / La Roiata,1.289,2350,1459,0,0,,0,,False
+16054,LIMW0,Aosta,Aosta / Pollein,1.152,2710,4146,2639,2420,0.5,83,1.2,False
+16101,16110,Trieste,Trieste,0.0,3803,10584,3662,3339,1.6,735,38.0,False
+16132,16140,Bologna / Borgo Panigale,Bologna / Borgo Panigale,1.11,3990,8094,3707,2547,5.3,529,96.4,True
+16216,16218,Viterbo,Viterbo / Bullicame,1.051,3582,1668,633,632,1.9,66,3.0,False
+16226,LIAP0,L`aquila / Coppito,L'Aquila / Preturo / San Vittorino,1.554,2710,162,162,161,0.6,59,1.7,False
+16289,KQLQ0,Napoli / Capodichino,Naples / Poggioreale,1.682,7585,1223,1223,1215,2.1,281,17.1,False
+16292,LIRI0,Pontecagnano / Faiano,Salerno / Bellizzi,0.815,2710,1808,1796,1795,1.3,79,0.0,False
+16332,16333,Lecce,Lecce / Collemeto,1.116,3230,1731,1099,827,4.0,224,75.4,False
+16459,KQNS0,Catania / Sigonella,Sigonella / Cuccumella,1.466,10686,3245,2644,541,3.5,44,0.0,False
+17350,69146,Adana / Incirlik,Adana / ?ncirlik,1.474,8051,2726,2726,2316,0.9,415,16.9,False
+17350,EQYK0,Adana / Incirlik,Adana / ?ncirlik,1.474,8051,2108,2108,2040,43.3,420,14.5,False
+60119,60120,Kenitra (rmaf) / Sidi Youssef,Kenitra,0.0,1803,1798,1797,1796,42.3,450,98.9,True
+62309,HEAL0,Dabaa,El Alamein / A? ?ab‘ah,1.101,1805,1802,1800,1798,23.7,240,22.9,False
+62336,62337,El Arish,El Arish,0.0,1620,9423,1620,1617,51.5,274,96.4,True
+62460,HESH0,Sharm El Sheikh,Sharm El Sheikhintl / Naama,0.0,2709,2112,2100,1924,2.1,3,0.0,False
+69146,EQYK0,Adana / ?ncirlik,Adana / ?ncirlik,0.0,2726,2108,2010,1954,7.3,602,15.6,False
+69679,99912,Rajilovak / Bjelugovi?i,Doglodi,1.371,2709,238,170,167,2.4,78,7.7,False
+ETOA0,KQKT0,Schweinfurt / Schweinfurthel [MISSPELLING] / Geldersheim,Schweinfurt / Geldersheim,0.189,449,1095,0,0,,0,,False

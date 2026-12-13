@@ -1,0 +1,10 @@
+# 02_veri_temizleme notebook'ları için Python paketleri (Python 3.11+)
+# Kurulum: pip install -r 02_veri_temizleme/requirements.txt
+pandas>=3.0
+pyarrow>=24.0
+numpy>=2.0
+matplotlib>=3.10
+jupyter>=1.1
+# Yalnızca spark_okuma_testi.ipynb için. PySpark 3.5 Java 8/11/17 ile çalışır;
+# PySpark 4 kullanılacaksa Java 17+ gerekir.
+pyspark>=3.5,<4

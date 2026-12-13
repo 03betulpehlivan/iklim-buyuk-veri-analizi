@@ -231,3 +231,6 @@ data/aggregated/
 *.tar.gz
 *.csv
 !data/sample/*.csv
+
+# 02_veri_temizleme: veri kalite raporu tabloları GitHub'a yüklenir
+!02_veri_temizleme/ciktilar/*.csv

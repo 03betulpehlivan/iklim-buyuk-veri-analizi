@@ -1,0 +1,17 @@
+kural,sinif,kolon,kontrol_edilen,ihlal,ihlal_%,istasyon_sayisi,ihlal_olan_yil
+temp_aralik_disi,imkansız,"temp,tmin,tmax",18874232,9098,0.0482,183,31
+wspd_buyuk_wpgt,imkansız,"wspd,wpgt",5636096,4396,0.078,205,17
+tmin_buyuk_tmax,imkansız,"tmin,tmax",19169086,2318,0.0121,38,31
+tsun_gun_uzunlugunu_asiyor,imkansız,tsun,3793673,105,0.0028,43,14
+tmax_sinir_disi,imkansız,tmax,19386406,14,0.0001,12,4
+tmin_sinir_disi,imkansız,tmin,19213957,4,0.0,3,3
+wpgt_sinir_disi,imkansız,wpgt,5641855,1,0.0,1,1
+temp_sinir_disi,imkansız,temp,20289371,0,0.0,0,0
+rhum_sinir_disi,imkansız,rhum,18428939,0,0.0,0,0
+prcp_sinir_disi,imkansız,prcp,16003143,0,0.0,0,0
+snwd_sinir_disi,imkansız,snwd,4646826,0,0.0,0,0
+wspd_sinir_disi,imkansız,wspd,15886352,0,0.0,0,0
+pres_sinir_disi,imkansız,pres,13455378,0,0.0,0,0
+tsun_sinir_disi,imkansız,tsun,3793673,0,0.0,0,0
+cldc_sinir_disi,imkansız,cldc,9839232,0,0.0,0,0
+rhum_sifir,şüpheli,rhum,18428939,52,0.0003,4,4

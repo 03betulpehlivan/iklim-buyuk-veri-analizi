@@ -8,7 +8,7 @@
 | Rol | Öğrenci | Görev | Klasör |
 | :--- | :--- | :--- | :--- |
 | Öğrenci 1 | **Rim** | Çok yıllı hava durumu veri setini hazırlar. | `01_veri_hazirlama/` |
-| Öğrenci 2 | *(Eklenecek)* | Eksik istasyon/gün kayıtlarını temizler ve kalite kontrolü yapar. | `02_veri_temizleme/` |
+| Öğrenci 2 | **Betül** | Eksik istasyon/gün kayıtlarını temizler ve kalite kontrolü yapar. | `02_veri_temizleme/` |
 | Öğrenci 3 | *(Eklenecek)* | Spark ile bölge, yıl, ay ve istasyon bazlı aggregation yapar. | `03_spark_aggregation/` |
 | Öğrenci 4 | *(Eklenecek)* | Sıcaklık/yağış tahmini veya ekstrem olay sınıflandırması geliştirir. | `04_makine_ogrenmesi/` |
 | Öğrenci 5 | *(Eklenecek)* | Uzun dönem trend görselleştirmesi ve dosya formatı performans karşılaştırması yapar. | `05_gorsellestirme_benchmark/` |
@@ -52,3 +52,32 @@
 | `*_source` | İlgili ölçümün resmi veri kaynağı (`ghcnd`, `dwd_daily`, `isd_lite` vb.) | Metin |
 | `station_name` / `country` / `bolge` | İstasyon adı, ülke kodu ve coğrafi bölge | Metin |
 | `latitude` / `longitude` / `elevation` | Enlem, boylam ve rakım | Derece / Metre |
+
+---
+
+## Temiz Veri Seti (Öğrenci 2: Betül)
+Ham veri kalite kontrolünden geçirilip temizlendi. **Sonraki adımlar (Spark aggregation, makine öğrenmesi, görselleştirme) bu temiz veriyi kullanmalıdır.** Ayrıntılar: [`02_veri_temizleme/README.md`](02_veri_temizleme/README.md) · Rapor: [`02_veri_temizleme/veri_kalite_raporu.md`](02_veri_temizleme/veri_kalite_raporu.md)
+
+* **Konum:** `data/clean/weather_clean/` (yıl bölümlemeli Parquet: `yil=1995/` … `yil=2025/`)
+* **Toplam Satır Sayısı:** **23.983.762 satır** · 3.536 istasyon · 52 kolon · 188,6 MB
+* **Google Drive (`weather_clean/` ve `stations_metadata_temiz.csv`):** https://drive.google.com/drive/folders/1VM-SRVtqG3g6j83D6RXRvurhcOqgSIY6?usp=sharing
+* **Spark ile okuma:** `spark.read.parquet("data/clean/weather_clean")` (Windows notu ve test: [`02_veri_temizleme/spark_okuma_testi.ipynb`](02_veri_temizleme/spark_okuma_testi.ipynb))
+
+### Yapılan Temizlik (Özet)
+| İşlem | Etkilenen |
+| :--- | ---: |
+| Çalışma bölgesi dışındaki 2 istasyon (Pasifik) ve 2 kopya istasyonun satırları silindi | 42.689 satır |
+| İmkansız değerler, takılı sensör değerleri ve kopya yağış değerleri boşaltıldı (`tmin > tmax`, %0 nem, −99.9 kodu, haftalarca aynı değer vb.) | 48.847 değer |
+| Kopya istasyonda silinen satırların, uzun kayıtlı eşinde boş olan ölçümleri aktarıldı | 4.654 değer |
+| En çok 2 günlük sıcaklık boşlukları dolduruldu | 1.265.017 değer |
+| Güçlü aykırı değerler ve tek günlük sıcaklık sıçramaları işaretlendi (silinmedi) | 68.520 değer |
+
+### Eklenen Kolonlar
+| Kolon | Açıklama |
+| :--- | :--- |
+| `temp/tmin/tmax_dolduruldu` | Değer ölçülmedi, kısa boşlukta tahmin edilerek dolduruldu |
+| `*_aykiri` (7 kolon) | Güçlü aykırı değer (istasyon + ay bazında IQR 3 ve \|z\| > 3) ya da tek günlük sıcaklık sıçraması; hata da olabilir, gerçek ekstrem olay da |
+| `*_tahmin` (11 kolon) | Değer hava tahmini / model çıktısı (`dwd_mosmix`, `metno_forecast`) ya da böyle bir değerden doldurulmuş; 2021 sonrasında değerlerin %44–56'sı |
+| `yil` | Yıl (klasör adından gelir) |
+
+> **Önemli:** Uzun dönem trend analizlerinde `*_tahmin = False`, ekstrem değer analizlerinde `*_aykiri` filtresi kullanılmalıdır. İstasyon seçimi için `stations_metadata_temiz.csv` içindeki `kalite_sinifi` kolonu kullanılabilir (`A`: ≥ 20 yıl ve ≥ %90 kapsam, 1.438 istasyon).

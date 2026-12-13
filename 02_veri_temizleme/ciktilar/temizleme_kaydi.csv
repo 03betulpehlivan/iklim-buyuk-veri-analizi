@@ -1,0 +1,57 @@
+islem,kolon,adet
+bölge dışı istasyon satırı silindi,satır,21635
+kopya istasyon satırı silindi,satır,21054
+fiziksel sınır dışı,wpgt,1
+tmin > tmax,tmin,2318
+tmin > tmax,tmax,2318
+temp aralık dışı,temp,7310
+temp aralık dışı,tmin,7310
+temp aralık dışı,tmax,7305
+wspd > wpgt,wspd,4396
+wspd > wpgt,wpgt,4396
+kopya istasyondan tamamlandı,snwd,3144
+güneşlenme > gün uzunluğu,tsun,104
+takılı sensör (≥ 10 gün aynı değer),rhum,1323
+takılı sensör (≥ 10 gün aynı değer),tmin,965
+takılı sensör (≥ 10 gün aynı değer),wspd,482
+takılı sensör (≥ 10 gün aynı değer),prcp,21
+takılı sensör (≥ 10 gün aynı değer),temp,557
+takılı sensör (≥ 10 gün aynı değer),pres,409
+fiziksel sınır dışı,tmin,4
+%0 nem,rhum,52
+takılı sensör (≥ 10 gün aynı değer),tmax,477
+kopya istasyondan tamamlandı,wspd,127
+kopya istasyondan tamamlandı,rhum,2
+kopya istasyondan tamamlandı,wpgt,139
+kopya istasyondan tamamlandı,pres,2
+kopya istasyon yağışı,prcp,9085
+fiziksel sınır dışı,tmax,14
+kopya istasyondan tamamlandı,tsun,1240
+"interpolasyon tutarsız, geri alındı",temp,28
+tek günlük sıçrama (aykırı işaretine dahil),tmin,446
+tek günlük sıçrama (aykırı işaretine dahil),tmax,274
+interpolasyonla dolduruldu,temp,38686
+interpolasyonla dolduruldu,tmin,673742
+interpolasyonla dolduruldu,tmax,552589
+aykırı olarak işaretlendi,temp,4233
+aykırı olarak işaretlendi,tmin,5376
+aykırı olarak işaretlendi,tmax,6170
+aykırı olarak işaretlendi,prcp,183
+aykırı olarak işaretlendi,rhum,13293
+aykırı olarak işaretlendi,wspd,38372
+aykırı olarak işaretlendi,pres,893
+ölçümü kalmayan satır silindi,satır,520
+hatalı rakım boşaltıldı,elevation,19370
+tek günlük sıçrama (aykırı işaretine dahil),temp,52
+"interpolasyon tutarsız, geri alındı",tmin,9
+"interpolasyon tutarsız, geri alındı",tmax,9
+tahmin kaynaklı olarak işaretlendi,temp,3203821
+tahmin kaynaklı olarak işaretlendi,tmin,3206872
+tahmin kaynaklı olarak işaretlendi,tmax,3191779
+tahmin kaynaklı olarak işaretlendi,rhum,3503986
+tahmin kaynaklı olarak işaretlendi,prcp,2658343
+tahmin kaynaklı olarak işaretlendi,wspd,4057094
+tahmin kaynaklı olarak işaretlendi,wpgt,3113998
+tahmin kaynaklı olarak işaretlendi,pres,4266102
+tahmin kaynaklı olarak işaretlendi,tsun,783832
+tahmin kaynaklı olarak işaretlendi,cldc,3511641
